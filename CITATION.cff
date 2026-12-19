@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Agent-Pilot in your research, please cite the following paper."
+title: "Agent-Pilot"
+type: software
+authors:
+  - name: "Agent-Pilot contributors"
+repository-code: "https://github.com/Yuxin-Du-Lab/AgentPilot"
+preferred-citation:
+  type: article
+  title: "Agent-Pilot: A Visual Hybrid Intelligence Closed-Loop Framework for Supervised Autonomous eVTOL Landing"
+  authors:
+    - family-names: Liu
+      given-names: Chenglin
+    - family-names: Du
+      given-names: Yuxin
+    - family-names: Chen
+      given-names: Yufan
+    - family-names: He
+      given-names: Dengbo
+    - family-names: Chen
+      given-names: Yingcong
+    - family-names: Yang
+      given-names: Hai
+  journal: "Communications in Transportation Research"
+  year: 2026
+  doi: "10.26599/COMMTR.2026.9640062"
+  url: "https://doi.org/10.26599/COMMTR.2026.9640062"

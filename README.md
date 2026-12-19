@@ -1,5 +1,7 @@
 # Agent-Pilot: A Visual Hybrid Intelligence Closed-Loop Framework for eVTOL Autonomous Landing
 
+[Paper](https://doi.org/10.26599/COMMTR.2026.9640062) · [Citation](#citation)
+
 ## Important Notes
 
 - After each failure or fault, reset both SAM and tracking from the Gradio frontend before starting the next run.
@@ -142,6 +144,25 @@ Once the server starts, open the Gradio URL printed in the terminal to access th
 cd path/to/AgentPilot/tools/aircraft
 source .venv/bin/activate
 python flight_agent.py --query "landing on the target vertipot"
+```
+
+## Citation
+
+If you use Agent-Pilot in your research, please cite our paper.
+
+Chenglin Liu, Yuxin Du, Yufan Chen, Dengbo He, Yingcong Chen, and Hai Yang (2026).
+[Agent-Pilot: A Visual Hybrid Intelligence Closed-Loop Framework for Supervised Autonomous eVTOL Landing](https://doi.org/10.26599/COMMTR.2026.9640062).
+*Communications in Transportation Research*.
+
+```bibtex
+@article{liu2026agentpilot,
+  author  = {Liu, Chenglin and Du, Yuxin and Chen, Yufan and He, Dengbo and Chen, Yingcong and Yang, Hai},
+  title   = {{Agent-Pilot}: A Visual Hybrid Intelligence Closed-Loop Framework for Supervised Autonomous {eVTOL} Landing},
+  journal = {Communications in Transportation Research},
+  year    = {2026},
+  doi     = {10.26599/COMMTR.2026.9640062},
+  url     = {https://doi.org/10.26599/COMMTR.2026.9640062}
+}
 ```
 
 ## Acknowledgment
